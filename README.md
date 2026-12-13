@@ -11,7 +11,7 @@ National Technical University of Athens (NTUA) · Athens, Greece
 
 ### Research
 
-**Construction Cost-Risk Research Suite** — an eight-paper, first-author research programme on quantitative construction cost risk: copula-based tail dependence, commodity-transmission networks, LSTM crisis early-warning, and portfolio-level risk monitoring on public procurement data. **One paper published** (*Construction Management and Economics*, Taylor & Francis, October 2026) **and one in press** (*Journal of Computing in Civil Engineering*, ASCE); further papers under peer review.
+**Construction Cost-Risk Research Suite** — a seven-paper, first-author research programme on quantitative construction cost risk: copula-based tail dependence, commodity-transmission networks, LSTM crisis early-warning, and portfolio-level risk monitoring on public procurement data. **One paper published Open Access** (*Construction Management and Economics*, 44(12), 1086–1106, Taylor & Francis) **and one in press** (*Journal of Computing in Civil Engineering*, ASCE); four further papers under peer review and one in development.
 
 [![Repository](https://img.shields.io/badge/Code-construction--risk--suite-181717?style=flat&logo=github)](https://github.com/DimitriosChronis/construction-risk-suite)
 
